@@ -5,8 +5,7 @@ class Solution {
     static long[] lazy;
 
     // Range update: mark positions as illuminated
-    static void lazyUpdate(int idx, int l, int r,
-                           int ql, int qr) {
+    static void lazyUpdate(int idx, int l, int r,int ql, int qr) {
 
         if (lazy[idx] == 1) {
             segTree[idx] = r - l + 1;
